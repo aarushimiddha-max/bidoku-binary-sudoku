@@ -1,0 +1,8 @@
+CC=gcc
+CFLAGS=-Wall
+
+all:
+	$(CC) main.c generator.c validator.c wincheck.c sudoku.c -o sudoku.cgi
+
+clean:
+	rm -f sudoku.cgi

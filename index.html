@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Binary Sudoku</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Binary Sudoku</h1>
+
+  <select id="difficulty">
+    <option value="4">Easy (4x4)</option>
+    <option value="6">Medium (6x6)</option>
+  </select>
+
+  <div id="timer">00:00</div>
+
+  <!-- ONLY Hints now -->
+  <div class="hintBox">
+    <h3>Line Hints (Binary → Decimal)</h3>
+    <div id="hints"></div>
+  </div>
+
+  <div id="grid"></div>
+
+  <div class="btnRow">
+    <button id="submitBtn">Submit</button>
+    <button id="restartBtn">Restart</button>
+  </div>
+
+  <div id="resultMessage"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
